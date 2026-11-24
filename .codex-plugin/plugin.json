@@ -1,6 +1,6 @@
 {
   "name": "android-skills",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "description": "Android skills are Google's official dedicated repository of AI-optimized, modular instructions and resources, to help LLMs better understand and execute specific patterns that follow the best practices and guidance on Android development. Android skills follow the open-standard agent skills - markdown files (SKILL.md) that provide a technical specification of a task, and ground LLMs with information on specialized domains and workflows.",
   "author": {
     "name": "Google / Android",
@@ -24,6 +24,10 @@
     "./device-ai/ml-kit-genai-prompt-api",
     "./device-ai/mlkit-agent-api",
     "./devtools/android-cli",
+    "./identity/digital-credentials/credential-holder",
+    "./identity/digital-credentials/credential-issuer",
+    "./identity/digital-credentials/credential-verifier",
+    "./identity/digital-credentials/phone-number-verification",
     "./identity/restore-credentials",
     "./identity/verified-email",
     "./jetpack-compose/adaptive",
@@ -42,6 +46,7 @@
     "./play/play-policy-insights",
     "./profilers/android-profiler",
     "./security/android-intent-security",
+    "./security/android-jni-security",
     "./security/android-permissions-security",
     "./system/edge-to-edge",
     "./system/glance-appwidget-updates-and-memory",
