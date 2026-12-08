@@ -1,6 +1,6 @@
 {
   "name": "android-skills",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "displayName": "Android Skills",
   "description": "Android skills are Google's official dedicated repository of AI-optimized, modular instructions and resources, to help LLMs better understand and execute specific patterns that follow the best practices and guidance on Android development. Android skills follow the open-standard agent skills - markdown files (SKILL.md) that provide a technical specification of a task, and ground LLMs with information on specialized domains and workflows.",
   "author": {
@@ -23,6 +23,8 @@
     "./device-ai/appfunctions",
     "./device-ai/litert/litert-lm",
     "./device-ai/litert/litert-runtime",
+    "./device-ai/ml-kit-genai-decision",
+    "./device-ai/ml-kit-genai-embedding",
     "./device-ai/ml-kit-genai-prompt-api",
     "./device-ai/mlkit-agent-api",
     "./devtools/android-cli",
